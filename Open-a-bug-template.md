@@ -1,4 +1,4 @@
-Please use the following markdown snippet as a template when opening a new issue:
+Please use the following markdown snippet as a template when opening a new bug:
 
 **Markdown snippet:**
 
