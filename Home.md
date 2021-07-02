@@ -1,1 +1,1 @@
-Read the following before opening an issue
+Welcome to Double commander wiki page
